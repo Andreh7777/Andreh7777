@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm Andrea! 👋
 
-<!--
-**Andreh7777/Andreh7777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🧬 Bioinformatician | 🤖 R&D AI Intern @ Seeweb | 🚀 Working on Regolo.ai
 
-Here are some ideas to get you started:
+I am a **Bioinformatician** currently pivoting my expertise into the world of high-performance AI infrastructure. As an **R&D AI Intern at Seeweb**, I contribute to the development of **[Regolo.ai](https://regolo.ai/)**, focusing on bridging the gap between advanced research and scalable AI solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💻 About Me
+- 🔭 **Current Focus:** Optimization and deployment of AI models within the Regolo ecosystem.
+- 🧬 **Background:** Leveraging my bioinformatics roots to approach complex data challenges with a scientific and analytical mindset.
+- ☁️ **Interest:** High-Performance Computing (HPC), LLMs, and Cloud AI infrastructure.
+- 🌱 **Always Learning:** Deepening my knowledge in GPU-accelerated computing and distributed machine learning.
+
+### 🛠 Tech Stack
+- **Languages:** Python (Primary), R (Bioinformatics), Bash.
+- **Tools & Infra:** Linux, Docker, Kubernetes, Git
+
+### 📬 Connect with me
+- 💼 [LinkedIn](https://www.linkedin.com/in/andrea-nardoni-496b521a1/)
+- 📧 [Email](nardoni.andrea7@gmail.com)
+
+---
+
+*"Exploring the intersection of biological complexity and artificial intelligence."*
