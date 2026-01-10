@@ -1,8 +1,8 @@
 # Hi there, I'm Andrea! 👋
 
-### 🧬 Bioinformatician | 🤖 R&D AI Intern @ Seeweb | 🚀 Working on Regolo.ai
+### 🤖 R&D AI Intern @ Seeweb | 🧬 Bioinformatician | 🚀 Working on Regolo.ai
 
-I am a **Bioinformatician** currently pivoting my expertise into the world of high-performance AI infrastructure. As an **R&D AI Intern at Seeweb**, I contribute to the development of **[Regolo.ai](https://regolo.ai/)**, focusing on bridging the gap between advanced research and scalable AI solutions.
+I am a software developer currently pivoting my expertise into the world of high-performance AI infrastructure. As an **R&D AI Intern at Seeweb**, I contribute to the development of **[Regolo.ai](https://regolo.ai/)**, focusing on bridging the gap between advanced research and scalable AI solutions.
 
 ---
 
