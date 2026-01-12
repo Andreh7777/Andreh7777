@@ -10,7 +10,6 @@ I am a software developer currently pivoting my expertise into the world of high
 - 🔭 **Current Focus:** Optimization and deployment of AI models within the Regolo ecosystem.
 - 🧬 **Background:** Leveraging my bioinformatics roots to approach complex data challenges with a scientific and analytical mindset.
 - ☁️ **Interest:** High-Performance Computing (HPC), LLMs, and Cloud AI infrastructure.
-- 🌱 **Always Learning:** Deepening my knowledge in GPU-accelerated computing and distributed machine learning.
 
 ### 🛠 Tech Stack
 - **Languages:** Python (Primary), R (Bioinformatics), Bash.
